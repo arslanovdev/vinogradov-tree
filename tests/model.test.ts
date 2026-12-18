@@ -144,6 +144,13 @@ describe('map coordinates', () => {
     expect(placeIntro(talachevo!)).toContain('61 башкира-вотчинника');
     expect(placeIntro(talachevo!)).toContain('274 двора и 1491 жителя');
   });
+  it('describes Studeny Klyuch and Bogorodskoe', () => {
+    const places = mapPlaces(tree);
+    const stk = places.find((place) => /Студ[её]н/i.test([place.name, ...place.fullNames].join(' ')));
+    const bog = places.find((place) => /Богородск/i.test([place.name, ...place.fullNames].join(' ')));
+    expect(placeIntro(stk!)).toContain('Дарья Константиновна');
+    expect(placeIntro(bog!)).toContain('Любовь Карловна');
+  });
   it('maps a located military event as a war place', () => {
     const parsed = parseGedcom([
       '0 @I1@ INDI',
