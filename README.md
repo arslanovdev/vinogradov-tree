@@ -23,6 +23,10 @@
 git add public/fedorovka_family.ged && git commit -m "обновление данных" && git push
 ```
 
+## Журнал изменений GEDCOM
+`docs/gedcom-changes.md` — что изменилось в `fedorovka_family.ged` с момента публикации, по персонам, семьям и источникам (➕/➖/✏️). Обновляется сам: git-хук `.githooks/pre-commit` при каждом коммите с GEDCOM (включить на новой копии: `git config core.hooksPath .githooks`); вручную — `npm run changelog`.
+База сравнения — `origin/main` (то, что на сайте). Если изменения перенесены куда-то ещё (например, на Familio), `npm run changelog:mark` ставит локальный тег `ged-published`, и дальше лог считается от него. Другая база: `npm run changelog -- <коммит>`.
+
 ## Разработка
 ```bash
 npm install

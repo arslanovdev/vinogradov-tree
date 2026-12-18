@@ -1,0 +1,6 @@
+#!/bin/sh
+# Обновляет docs/gedcom-changes.md, если в коммит входит GEDCOM.
+if git diff --cached --name-only | grep -q '^public/fedorovka_family.ged$'; then
+  npx --no-install vite-node scripts/ged-changelog.ts --staged >/dev/null || exit 1
+  git add docs/gedcom-changes.md
+fi

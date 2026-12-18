@@ -11,7 +11,9 @@
     "test": "vitest run",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "validate:gedcom": "vite-node scripts/validate-gedcom.ts",
-    "normalize:gedcom": "vite-node scripts/normalize-gedcom.ts"
+    "normalize:gedcom": "vite-node scripts/normalize-gedcom.ts",
+    "changelog": "vite-node scripts/ged-changelog.ts",
+    "changelog:mark": "git tag -f ged-published HEAD && vite-node scripts/ged-changelog.ts"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^5.0.3",
