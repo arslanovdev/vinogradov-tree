@@ -8,7 +8,7 @@
   import Detail from './Detail.svelte';
   import Search from './Search.svelte';
   import type { Component } from 'svelte';
-  import { Map as MapIcon, TreePine, LocateFixed, Plus, Minus, Maximize, Info, Star, Cross, Grid2X2 } from '@lucide/svelte';
+  import { Map as MapIcon, TreePine, LocateFixed, Plus, Minus, Maximize, Info, Star, Cross } from '@lucide/svelte';
 
   let tree = $state<TreeData | null>(null);
   let layout = $state<Layout | null>(null);
@@ -16,10 +16,11 @@
   let error = $state<string | null>(null);
   let vw = $state(typeof window !== 'undefined' ? window.innerWidth : 1200);
   let legendOpen = $state(false);
-  let mode = $state<'tree' | 'map' | 'gallery'>('tree');
-  let MapView = $state<Component<any> | null>(null);
-  let ScanGallery = $state<Component<any> | null>(null);
+  let mode = $state<'tree' | 'map'>('tree');
+  type MapApi = { zoom: (direction: 1 | -1) => void; overview: () => void };
+  let MapView = $state<Component<any, MapApi> | null>(null);
   let treeRef: Tree | undefined = $state();
+  let mapRef: MapApi | undefined = $state();
 
   const mobile = $derived(vw <= 640);
   const peopleCount = $derived(tree ? Object.keys(tree.indi).length : 0);
@@ -34,9 +35,6 @@
       tree = t;
     } catch (e) {
       error = (e as Error).message;
-    }
-    if (import.meta.env.DEV) {
-      ScanGallery = (await import('./ScanGallery.svelte')).default as Component<any>;
     }
     const onR = () => (vw = window.innerWidth);
     window.addEventListener('resize', onR);
@@ -54,12 +52,8 @@
     mode = mode === 'map' ? 'tree' : 'map';
     if (mode === 'map') {
       selected = null;
-      if (!MapView) MapView = (await import('./MapView.svelte')).default as Component<any>;
+      if (!MapView) MapView = (await import('./MapView.svelte')).default as Component<any, MapApi>;
     }
-  }
-
-  function toggleGallery() {
-    mode = mode === 'gallery' ? 'tree' : 'gallery';
   }
 </script>
 
@@ -71,13 +65,11 @@
     <div class="center err">Не удалось загрузить данные древа: {error}</div>
   {:else if !tree || !layout}
     <div class="center muted">Загрузка древа…</div>
-  {:else if mode === 'gallery' && ScanGallery}
-    <ScanGallery onclose={() => (mode = 'tree')} />
   {:else}
     <Tree bind:this={treeRef} {tree} {layout} {selected} onselect={select} />
 
     {#if mode === 'map' && MapView}
-      <MapView {tree} {layout} {mobile} ongoto={goto} />
+      <MapView bind:this={mapRef} {tree} {layout} {mobile} ongoto={goto} />
     {/if}
 
     {#if mode === 'tree'}
@@ -121,14 +113,16 @@
     {/if}
 
     <div class="controls">
-      {#if import.meta.env.DEV}
-        <button class="ctl light" onclick={toggleGallery} title="Временная галерея сканов" aria-label="Временная галерея сканов">
-          <Grid2X2 size={19} strokeWidth={2} />
-        </button>
-      {/if}
       <button class="ctl light" onclick={toggleMap} title={mode === 'map' ? 'К дереву' : 'Карта рода'} aria-label={mode === 'map' ? 'К дереву' : 'Карта рода'}>
         {#if mode === 'map'}<TreePine size={20} strokeWidth={2} />{:else}<MapIcon size={20} strokeWidth={2} />{/if}
       </button>
+      {#if mode === 'map' && !mobile}
+        <div class="zbox">
+          <button onclick={() => mapRef?.zoom(1)} title="Приблизить" aria-label="Приблизить"><Plus size={19} strokeWidth={2} /></button>
+          <button onclick={() => mapRef?.zoom(-1)} title="Отдалить" aria-label="Отдалить"><Minus size={19} strokeWidth={2} /></button>
+          <button onclick={() => mapRef?.overview()} title="Вся карта" aria-label="Вся карта"><Maximize size={17} strokeWidth={2} /></button>
+        </div>
+      {/if}
       {#if mode === 'tree'}
         <button class="ctl accent" onclick={() => treeRef?.findMe()} title="Найти меня" aria-label="Найти меня"><LocateFixed size={20} strokeWidth={2.2} /></button>
         <div class="zbox">

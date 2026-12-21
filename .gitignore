@@ -11,3 +11,4 @@ research/case-vinogradova/*
 !research/case-vinogradova/raw/
 research/case-vinogradova/raw/*
 !research/case-vinogradova/raw/rgada-350-2-2454-nushtaeva/
+__pycache__/

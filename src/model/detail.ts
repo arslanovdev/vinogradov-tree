@@ -59,29 +59,42 @@ function cleanupSourceText(text: string): string {
     .trim();
 }
 
-function sourceTitle(text: string): string {
+/** Заголовок записи SOUR, оформленной как «Документ — реквизиты»: часть до первого тире. */
+function recordHead(text: string): string | null {
+  const cut = text.indexOf(' — ');
+  if (cut < 0) return null;
+  const head = cleanupSourceText(text.slice(0, cut));
+  return head.length >= 3 && head.length <= 110 ? head : null;
+}
+
+function sourceTitle(text: string, record = false): string {
+  // У записи SOUR заголовок уже написан человеком; общие догадки по словам
+  // («ревиз…» + год, «метрик…») нужны только цитатам без такой записи.
+  const head = record ? recordHead(text) : null;
   if (/Память народа/i.test(text)) return '«Память народа»';
   if (/ОБД\s*«Мемориал»/i.test(text)) return 'ОБД «Мемориал»';
   if (/«Подвиг народа»/i.test(text)) return '«Подвиг народа»';
   if (/Они вернулись с Победой/i.test(text)) return 'Книга «Они вернулись с Победой»';
   if (/Герои тыла/i.test(text)) return 'Книга «Герои тыла»';
-  if (/наградн/i.test(text)) return 'Наградной лист';
-  if (/донесен|потер/i.test(text)) return 'Донесение о потерях';
-  if (/военноплен|плен/i.test(text)) return 'Карточка военнопленного';
-  if (/перепис[ьи]\s*1917|подворн/i.test(text)) return 'Подворная карточка переписи 1917';
-  if (/РС\s*1816\s*\/\s*1820|ревиз/i.test(text) && /1816/.test(text) && /1820/.test(text)) return 'Ревизская сказка 1816/1820';
-  if (/РС\s*1850\s*\/\s*1856|ревиз/i.test(text) && /1850/.test(text) && /1856/.test(text)) return 'Ревизская сказка 1850/1856';
-  if (/РС\s*1850|ревиз/i.test(text) && /1850/.test(text)) return 'Ревизская сказка 1850';
-  if (/РС\s*1834|ревиз/i.test(text) && /1834/.test(text)) return 'Ревизская сказка 1834';
-  if (/РС\s*1811|ревиз/i.test(text) && /1811/.test(text)) return 'Ревизская сказка 1811';
-  if (/метрик|метрич/i.test(text)) return 'Метрическая книга';
-  if (/Книга памяти/i.test(text)) return 'Книга памяти';
+  if (!head) {
+    if (/наградн/i.test(text)) return 'Наградной лист';
+    if (/донесен|потер/i.test(text)) return 'Донесение о потерях';
+    if (/военноплен|плен/i.test(text)) return 'Карточка военнопленного';
+    if (/перепис[ьи]\s*1917|подворн/i.test(text)) return 'Подворная карточка переписи 1917';
+    if (/РС\s*1816\s*\/\s*1820|ревиз/i.test(text) && /1816/.test(text) && /1820/.test(text)) return 'Ревизская сказка 1816/1820';
+    if (/РС\s*1850\s*\/\s*1856|ревиз/i.test(text) && /1850/.test(text) && /1856/.test(text)) return 'Ревизская сказка 1850/1856';
+    if (/РС\s*1850|ревиз/i.test(text) && /1850/.test(text)) return 'Ревизская сказка 1850';
+    if (/РС\s*1834|ревиз/i.test(text) && /1834/.test(text)) return 'Ревизская сказка 1834';
+    if (/РС\s*1811|ревиз/i.test(text) && /1811/.test(text)) return 'Ревизская сказка 1811';
+    if (/метрик|метрич/i.test(text)) return 'Метрическая книга';
+    if (/Книга памяти/i.test(text)) return 'Книга памяти';
+  }
   const tree = text.match(/Familio\s*\((древо[^)]*)\)/i);
   if (tree) return tree[1][0].toUpperCase() + tree[1].slice(1);
-  if (/Familio/i.test(text) && /familio\.org\/persons\//i.test(text)) return 'Профиль Familio';
+  if (!head && /Familio/i.test(text) && /familio\.org\/persons\//i.test(text)) return 'Профиль Familio';
   // Заголовки структурных SOUR-записей (TITL + PAGE), чтобы эвристика не резала
   // титул по точке внутри «pamyat-naroda.ru», «.xlsx» или архивного «ф. …».
-  if (/РС\s*1795/i.test(text)) return 'Ревизская сказка 1795';
+  if (!head && /РС\s*1795/i.test(text)) return 'Ревизская сказка 1795';
   if (/rsfedorovkamordva1795/i.test(text)) return 'Familio, каталог ревизий Фёдоровки';
   if (/Бекин.*«Красная книга»/i.test(text)) return '«Красная книга» А. М. Бекина';
   if (/Рабочая индексация «МК Федоровки/i.test(text)) return 'Рабочая индексация МК Фёдоровки';
@@ -95,13 +108,19 @@ function sourceTitle(text: string): string {
   if (/Книга учёта движения населения г\. Оренбурга/i.test(text)) return 'Книга учёта движения населения г. Оренбурга';
   if (/Соглашение жителей Алмантаева/i.test(text)) return 'Соглашение о переселении, 1812';
   if (/Причисление 52 душ/i.test(text)) return 'Причисление переселенцев, 1807';
+  if (head) return head;
   const first = cleanupSourceText(text).split(/[.;:]/)[0].trim();
   return first.length > 80 ? first.slice(0, 77) + '...' : first || 'Источник';
 }
 
 function sourceRepository(text: string): string | null {
+  if (/РГВИА/.test(text)) return 'РГВИА';
   if (/pamyat-naroda|podvignaroda|ЦАМО|person-hero|podvig-chelovek|donesenie|nagrazhdenie/i.test(text)) return 'Память народа / ЦАМО';
   if (/Familio/i.test(text)) return 'Familio';
+  if (/РГАДА/.test(text)) return 'РГАДА';
+  if (/ГАПО/.test(text)) return 'ГАПО';
+  if (/ЦГАРМ|ЦГА Мордовии/.test(text)) return 'ЦГА Мордовии';
+  if (/ОГАОО/.test(text)) return 'ОГАОО';
   if (/НА РБ|ф\.[РИИ]-|фонд/i.test(text)) return 'НА РБ';
   if (/РГБ|viewer\.rsl/i.test(text)) return 'РГБ';
   if (/Яндекс|yandex/i.test(text)) return 'Яндекс Архив';
@@ -124,13 +143,14 @@ function citationKey(citation: SourceCitation): string {
 function formatSource(citation: SourceCitation): SourceRef {
   const combined = [citation.title, citation.page].filter(Boolean).join('; ');
   const url = sourceUrl(combined);
-  const title = sourceTitle(citation.title);
+  const title = sourceTitle(citation.title, Boolean(citation.sourceId));
   let description = cleanupSourceText(citation.title);
-  description = description.replace(title, '').replace(/^[\s:—-]+/, '').trim();
+  description = description.replace(title, '').replace(/^[\s:,—-]+/, '').replace(/[\s:;,]+$/, '').trim();
   const citationDetail = citation.page ? cleanupSourceText(citation.page) : '';
   const citations = citationDetail ? [citationDetail] : [];
   const detailParts = [description, ...citations].filter(Boolean);
-  const repository = /Familio/i.test(title) ? null : sourceRepository(combined);
+  // Хранилище — по самой записи источника; по тексту цитаты — только если в записи его нет.
+  const repository = /Familio/i.test(title) ? null : sourceRepository(citation.title) ?? sourceRepository(combined);
   return {
     title,
     description: description || null,

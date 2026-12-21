@@ -1,0 +1,2072 @@
+[
+{
+"area": "molch",
+"name": "Агеево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.61051,
+"lon": 43.46,
+"n": 1
+},
+{
+"area": "molch",
+"name": "Айкеево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.56081,
+"lon": 43.40292,
+"n": 2
+},
+{
+"area": "molch",
+"name": "Айсино",
+"old": "",
+"place": "locality",
+"abandoned": true,
+"lat": 54.53849,
+"lon": 43.52062,
+"n": 3
+},
+{
+"area": "molch",
+"name": "Аксёл",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.60022,
+"lon": 43.42128,
+"n": 4
+},
+{
+"area": "molch",
+"name": "Акчеево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.63576,
+"lon": 43.7469,
+"n": 5
+},
+{
+"area": "molch",
+"name": "Александровка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.5944,
+"lon": 43.94162,
+"n": 6
+},
+{
+"area": "molch",
+"name": "Алкаево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.60331,
+"lon": 43.36178,
+"n": 7
+},
+{
+"area": "molch",
+"name": "Андреевка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.63695,
+"lon": 43.32835,
+"n": 8
+},
+{
+"area": "molch",
+"name": "Андреевка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.73,
+"lon": 43.4626,
+"n": 9
+},
+{
+"area": "molch",
+"name": "Армеевка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.63047,
+"lon": 43.52394,
+"n": 10
+},
+{
+"area": "molch",
+"name": "Барановка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.45843,
+"lon": 43.79879,
+"n": 11
+},
+{
+"area": "molch",
+"name": "Бегишево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.57029,
+"lon": 43.37735,
+"n": 12
+},
+{
+"area": "molch",
+"name": "Беликовские Выселки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.46482,
+"lon": 43.62209,
+"n": 13
+},
+{
+"area": "molch",
+"name": "Бобылёвские Выселки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.44029,
+"lon": 43.7642,
+"n": 14
+},
+{
+"area": "molch",
+"name": "Большие Мордовские Пошаты",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.66033,
+"lon": 43.70363,
+"n": 15
+},
+{
+"area": "molch",
+"name": "Большой Уркат",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.68738,
+"lon": 43.85273,
+"n": 16
+},
+{
+"area": "molch",
+"name": "Будаево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.71508,
+"lon": 43.90758,
+"n": 17
+},
+{
+"area": "molch",
+"name": "Булаево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.55667,
+"lon": 43.55737,
+"n": 18
+},
+{
+"area": "molch",
+"name": "Буртасы",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.63692,
+"lon": 43.56123,
+"n": 19
+},
+{
+"area": "molch",
+"name": "Вачеевка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.63099,
+"lon": 43.70461,
+"n": 20
+},
+{
+"area": "molch",
+"name": "Вольный",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.69964,
+"lon": 43.89586,
+"n": 21
+},
+{
+"area": "molch",
+"name": "Грачевник",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.44552,
+"lon": 43.80454,
+"n": 22
+},
+{
+"area": "molch",
+"name": "Гремячево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.43813,
+"lon": 43.43196,
+"n": 23
+},
+{
+"area": "molch",
+"name": "Гумны",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.38794,
+"lon": 43.72835,
+"n": 24
+},
+{
+"area": "molch",
+"name": "Дасаево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.55911,
+"lon": 43.35611,
+"n": 25
+},
+{
+"area": "molch",
+"name": "Дашкино",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.57185,
+"lon": 43.47356,
+"n": 26
+},
+{
+"area": "molch",
+"name": "Ельники",
+"old": "",
+"place": "town",
+"abandoned": false,
+"lat": 54.62252,
+"lon": 43.87346,
+"n": 27
+},
+{
+"area": "molch",
+"name": "Енаково",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.53467,
+"lon": 43.42517,
+"n": 28
+},
+{
+"area": "molch",
+"name": "Енгуразово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.54119,
+"lon": 43.34404,
+"n": 29
+},
+{
+"area": "molch",
+"name": "Жегалово",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.71136,
+"lon": 43.41856,
+"n": 30
+},
+{
+"area": "molch",
+"name": "Желтоногово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.476,
+"lon": 43.76391,
+"n": 31
+},
+{
+"area": "molch",
+"name": "Заберёзово",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.44578,
+"lon": 43.68238,
+"n": 32
+},
+{
+"area": "molch",
+"name": "Заречное",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.4178,
+"lon": 43.81175,
+"n": 33
+},
+{
+"area": "molch",
+"name": "Зиновские Выселки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.4414,
+"lon": 43.57363,
+"n": 34
+},
+{
+"area": "molch",
+"name": "Идеево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.52897,
+"lon": 43.37092,
+"n": 35
+},
+{
+"area": "molch",
+"name": "Ишейки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.5557,
+"lon": 43.33591,
+"n": 36
+},
+{
+"area": "molch",
+"name": "Кабаново",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.64135,
+"lon": 43.73393,
+"n": 37
+},
+{
+"area": "molch",
+"name": "Каменный Брод",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.60978,
+"lon": 43.78747,
+"n": 38
+},
+{
+"area": "molch",
+"name": "Каньгуши",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.53491,
+"lon": 43.7878,
+"n": 39
+},
+{
+"area": "molch",
+"name": "Карлино",
+"old": "",
+"place": "locality",
+"abandoned": true,
+"lat": 54.56057,
+"lon": 43.58246,
+"n": 40
+},
+{
+"area": "molch",
+"name": "Козловка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.63395,
+"lon": 43.34408,
+"n": 41
+},
+{
+"area": "molch",
+"name": "Кользиваново",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.36132,
+"lon": 43.64503,
+"n": 42
+},
+{
+"area": "molch",
+"name": "Комаровка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.62072,
+"lon": 43.7769,
+"n": 43
+},
+{
+"area": "molch",
+"name": "Кочемасово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.49694,
+"lon": 43.36764,
+"n": 44
+},
+{
+"area": "molch",
+"name": "Красная Волна",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.49925,
+"lon": 43.8096,
+"n": 45
+},
+{
+"area": "molch",
+"name": "Красная Подгора",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.48244,
+"lon": 43.79731,
+"n": 46
+},
+{
+"area": "molch",
+"name": "Краснополье",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.43069,
+"lon": 43.54296,
+"n": 47
+},
+{
+"area": "molch",
+"name": "Краснослободск",
+"old": "",
+"place": "town",
+"abandoned": false,
+"lat": 54.43067,
+"lon": 43.7779,
+"n": 48
+},
+{
+"area": "molch",
+"name": "Красные Горки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.72893,
+"lon": 43.88133,
+"n": 49
+},
+{
+"area": "molch",
+"name": "Красный",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.69943,
+"lon": 43.36373,
+"n": 50
+},
+{
+"area": "molch",
+"name": "Кривошеево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.54104,
+"lon": 43.45122,
+"n": 51
+},
+{
+"area": "molch",
+"name": "Куликово",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.41131,
+"lon": 43.65079,
+"n": 52
+},
+{
+"area": "molch",
+"name": "Куриловка",
+"old": "",
+"place": "locality",
+"abandoned": true,
+"lat": 54.38717,
+"lon": 43.35793,
+"n": 53
+},
+{
+"area": "molch",
+"name": "Лаушки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.44397,
+"lon": 43.81484,
+"n": 54
+},
+{
+"area": "molch",
+"name": "Лепченка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.52906,
+"lon": 43.88067,
+"n": 55
+},
+{
+"area": "molch",
+"name": "Ликинье",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.61475,
+"lon": 43.72595,
+"n": 56
+},
+{
+"area": "molch",
+"name": "Липовка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.4465,
+"lon": 43.36234,
+"n": 57
+},
+{
+"area": "molch",
+"name": "Литва",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.41723,
+"lon": 43.76454,
+"n": 58
+},
+{
+"area": "molch",
+"name": "Лобановка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.623,
+"lon": 43.70613,
+"n": 59
+},
+{
+"area": "molch",
+"name": "Малый Уркат",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.66375,
+"lon": 43.8452,
+"n": 60
+},
+{
+"area": "molch",
+"name": "Матвеево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.55661,
+"lon": 43.48678,
+"n": 61
+},
+{
+"area": "molch",
+"name": "Мельсяны",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.602,
+"lon": 43.79373,
+"n": 62
+},
+{
+"area": "molch",
+"name": "Митрялы",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.65214,
+"lon": 43.3911,
+"n": 63
+},
+{
+"area": "molch",
+"name": "Молчаново",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.56427,
+"lon": 43.6431,
+"n": 64
+},
+{
+"area": "molch",
+"name": "Мордовские Парки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.4196,
+"lon": 43.50908,
+"n": 65
+},
+{
+"area": "molch",
+"name": "Мордовско-Маскинские Выселки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.51243,
+"lon": 43.9524,
+"n": 66
+},
+{
+"area": "molch",
+"name": "Мордовское Корино",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.6837,
+"lon": 43.64792,
+"n": 67
+},
+{
+"area": "molch",
+"name": "Мордовское Маскино",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.5071,
+"lon": 43.78889,
+"n": 68
+},
+{
+"area": "molch",
+"name": "Мошково-Никольское",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.43244,
+"lon": 43.423,
+"n": 69
+},
+{
+"area": "molch",
+"name": "Нижние Борки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.65742,
+"lon": 43.46089,
+"n": 70
+},
+{
+"area": "molch",
+"name": "Новая Горяша",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.53205,
+"lon": 43.55583,
+"n": 71
+},
+{
+"area": "molch",
+"name": "Новая Кярьга",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.40768,
+"lon": 43.37504,
+"n": 72
+},
+{
+"area": "molch",
+"name": "Новое Авкиманово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.63998,
+"lon": 43.37314,
+"n": 73
+},
+{
+"area": "molch",
+"name": "Новое Зубарево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.37588,
+"lon": 43.91765,
+"n": 74
+},
+{
+"area": "molch",
+"name": "Новое Кадышево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.64068,
+"lon": 43.69205,
+"n": 75
+},
+{
+"area": "molch",
+"name": "Новочадово",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.39803,
+"lon": 43.33078,
+"n": 76
+},
+{
+"area": "molch",
+"name": "Новоямская Слобода",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.74018,
+"lon": 43.72201,
+"n": 77
+},
+{
+"area": "molch",
+"name": "Новые Пичингуши",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.56938,
+"lon": 43.69639,
+"n": 78
+},
+{
+"area": "molch",
+"name": "Новые Шалы",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.70368,
+"lon": 43.63165,
+"n": 79
+},
+{
+"area": "molch",
+"name": "Новый Усад",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.4727,
+"lon": 43.79529,
+"n": 80
+},
+{
+"area": "molch",
+"name": "Октябрь",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.69998,
+"lon": 43.76126,
+"n": 81
+},
+{
+"area": "molch",
+"name": "Павловка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.37149,
+"lon": 43.34203,
+"n": 82
+},
+{
+"area": "molch",
+"name": "Павловка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.74248,
+"lon": 43.39758,
+"n": 83
+},
+{
+"area": "molch",
+"name": "Павловский кордон",
+"old": "",
+"place": "locality",
+"abandoned": true,
+"lat": 54.75395,
+"lon": 43.40035,
+"n": 84
+},
+{
+"area": "molch",
+"name": "Пеньково",
+"old": "Пенькозавод",
+"place": "village",
+"abandoned": false,
+"lat": 54.38775,
+"lon": 43.8207,
+"n": 85
+},
+{
+"area": "molch",
+"name": "Пиевка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.73457,
+"lon": 43.36107,
+"n": 86
+},
+{
+"area": "molch",
+"name": "Плужное",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.37669,
+"lon": 43.74884,
+"n": 87
+},
+{
+"area": "molch",
+"name": "Подайкеево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.55377,
+"lon": 43.39921,
+"n": 88
+},
+{
+"area": "molch",
+"name": "Полочино",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.67108,
+"lon": 43.82156,
+"n": 89
+},
+{
+"area": "molch",
+"name": "Польское Ардашево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.4772,
+"lon": 43.3736,
+"n": 90
+},
+{
+"area": "molch",
+"name": "Польское Цибаево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.50723,
+"lon": 43.3413,
+"n": 91
+},
+{
+"area": "molch",
+"name": "Полянки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.74002,
+"lon": 43.48414,
+"n": 92
+},
+{
+"area": "molch",
+"name": "Потякши",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.5215,
+"lon": 43.77334,
+"n": 93
+},
+{
+"area": "molch",
+"name": "Преображенский",
+"old": "Совхоз «Красный коноплевод»",
+"place": "village",
+"abandoned": false,
+"lat": 54.38073,
+"lon": 43.82756,
+"n": 94
+},
+{
+"area": "molch",
+"name": "Пригородное",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.41164,
+"lon": 43.76637,
+"n": 95
+},
+{
+"area": "molch",
+"name": "Приютово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.7397,
+"lon": 43.47674,
+"n": 96
+},
+{
+"area": "molch",
+"name": "Пурдошки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.66636,
+"lon": 43.54823,
+"n": 97
+},
+{
+"area": "molch",
+"name": "Рощино",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.64207,
+"lon": 43.5447,
+"n": 98
+},
+{
+"area": "molch",
+"name": "Русиново",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.74,
+"lon": 43.93194,
+"n": 99
+},
+{
+"area": "molch",
+"name": "Русские Парки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.45037,
+"lon": 43.46322,
+"n": 100
+},
+{
+"area": "molch",
+"name": "Русские Полянки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.43018,
+"lon": 43.81785,
+"n": 101
+},
+{
+"area": "molch",
+"name": "Русско-Полянские Выселки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.48586,
+"lon": 43.62587,
+"n": 102
+},
+{
+"area": "molch",
+"name": "Русское Адаево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.60631,
+"lon": 43.45002,
+"n": 103
+},
+{
+"area": "molch",
+"name": "Русское Корино",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.67895,
+"lon": 43.65593,
+"n": 104
+},
+{
+"area": "molch",
+"name": "Русское Маскино",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.51303,
+"lon": 43.80755,
+"n": 105
+},
+{
+"area": "molch",
+"name": "Свободный",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.73635,
+"lon": 43.89102,
+"n": 106
+},
+{
+"area": "molch",
+"name": "Селищи",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.46808,
+"lon": 43.50284,
+"n": 107
+},
+{
+"area": "molch",
+"name": "Сендюково",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.51795,
+"lon": 43.39294,
+"n": 108
+},
+{
+"area": "molch",
+"name": "Синяково",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.42739,
+"lon": 43.68271,
+"n": 109
+},
+{
+"area": "molch",
+"name": "Слободские Дубровки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.39796,
+"lon": 43.54063,
+"n": 110
+},
+{
+"area": "molch",
+"name": "Софьино",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.69399,
+"lon": 43.94052,
+"n": 111
+},
+{
+"area": "molch",
+"name": "Старая Кярьга",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.41956,
+"lon": 43.34581,
+"n": 112
+},
+{
+"area": "molch",
+"name": "Старая Ямская Слобода",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.58485,
+"lon": 43.57075,
+"n": 113
+},
+{
+"area": "molch",
+"name": "Стародевичье",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.59024,
+"lon": 43.76926,
+"n": 114
+},
+{
+"area": "molch",
+"name": "Старое Авкиманово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.63363,
+"lon": 43.41242,
+"n": 115
+},
+{
+"area": "molch",
+"name": "Старое Зубарево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.39971,
+"lon": 43.81222,
+"n": 116
+},
+{
+"area": "molch",
+"name": "Старые Горяши",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.44265,
+"lon": 43.77974,
+"n": 117
+},
+{
+"area": "molch",
+"name": "Старые Пичингуши",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.57841,
+"lon": 43.83432,
+"n": 118
+},
+{
+"area": "molch",
+"name": "Старые Русские Пошаты",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.683,
+"lon": 43.73154,
+"n": 119
+},
+{
+"area": "molch",
+"name": "Старые Шалы",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.69341,
+"lon": 43.61322,
+"n": 120
+},
+{
+"area": "molch",
+"name": "Старый Ковыляй",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.63176,
+"lon": 43.50017,
+"n": 121
+},
+{
+"area": "molch",
+"name": "Старый Тештелим",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.5621,
+"lon": 43.76798,
+"n": 122
+},
+{
+"area": "molch",
+"name": "Сузелятка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.59184,
+"lon": 43.65458,
+"n": 123
+},
+{
+"area": "molch",
+"name": "Тарханы",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.53812,
+"lon": 43.40979,
+"n": 124
+},
+{
+"area": "molch",
+"name": "Татарское Адаево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.60316,
+"lon": 43.43659,
+"n": 125
+},
+{
+"area": "molch",
+"name": "Татарское Акашево",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.50867,
+"lon": 43.39092,
+"n": 126
+},
+{
+"area": "molch",
+"name": "Тенишево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.35378,
+"lon": 43.76262,
+"n": 127
+},
+{
+"area": "molch",
+"name": "Торфоразработки",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.68264,
+"lon": 43.34844,
+"n": 128
+},
+{
+"area": "molch",
+"name": "Тройни",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.48973,
+"lon": 43.48299,
+"n": 129
+},
+{
+"area": "molch",
+"name": "Тумалейка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.55142,
+"lon": 43.76994,
+"n": 130
+},
+{
+"area": "molch",
+"name": "Тумсово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.56462,
+"lon": 43.42227,
+"n": 131
+},
+{
+"area": "molch",
+"name": "Тустатово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.50582,
+"lon": 43.74601,
+"n": 132
+},
+{
+"area": "molch",
+"name": "Урей 1-й",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.7203,
+"lon": 43.88799,
+"n": 133
+},
+{
+"area": "molch",
+"name": "Урей 3-й",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.59713,
+"lon": 43.54944,
+"n": 134
+},
+{
+"area": "molch",
+"name": "Чекаевка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.59723,
+"lon": 43.57287,
+"n": 135
+},
+{
+"area": "molch",
+"name": "Черляй",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.76384,
+"lon": 43.67251,
+"n": 136
+},
+{
+"area": "molch",
+"name": "Черновские Выселки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.49112,
+"lon": 43.59646,
+"n": 137
+},
+{
+"area": "molch",
+"name": "Чукалы",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.52527,
+"lon": 43.63369,
+"n": 138
+},
+{
+"area": "molch",
+"name": "Чумартово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.67173,
+"lon": 43.34246,
+"n": 139
+},
+{
+"area": "molch",
+"name": "Чурино",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.6564,
+"lon": 43.77457,
+"n": 140
+},
+{
+"area": "molch",
+"name": "Шайгуши",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.39805,
+"lon": 43.38234,
+"n": 141
+},
+{
+"area": "molch",
+"name": "Шурбино",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.5598,
+"lon": 43.46005,
+"n": 142
+},
+{
+"area": "semil",
+"name": "Акшенас",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.04171,
+"lon": 45.12359,
+"n": 143
+},
+{
+"area": "semil",
+"name": "Александрия",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.82549,
+"lon": 45.37732,
+"n": 144
+},
+{
+"area": "semil",
+"name": "Аргамаково",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.98363,
+"lon": 45.09197,
+"n": 145
+},
+{
+"area": "semil",
+"name": "Архангельское Голицыно",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.04066,
+"lon": 45.05313,
+"n": 146
+},
+{
+"area": "semil",
+"name": "Белый Ключ",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.87982,
+"lon": 45.47274,
+"n": 147
+},
+{
+"area": "semil",
+"name": "Большой Вьяс",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.81455,
+"lon": 45.48947,
+"n": 148
+},
+{
+"area": "semil",
+"name": "Булгаково",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.06063,
+"lon": 45.24429,
+"n": 149
+},
+{
+"area": "semil",
+"name": "Бутурлино",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.89941,
+"lon": 45.07495,
+"n": 150
+},
+{
+"area": "semil",
+"name": "Владимировка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.84666,
+"lon": 45.57126,
+"n": 151
+},
+{
+"area": "semil",
+"name": "Владыкино",
+"old": "",
+"place": "locality",
+"abandoned": true,
+"lat": 53.82876,
+"lon": 45.11411,
+"n": 152
+},
+{
+"area": "semil",
+"name": "Внуковка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.02649,
+"lon": 45.2801,
+"n": 153
+},
+{
+"area": "semil",
+"name": "Воеводское",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.94866,
+"lon": 45.37686,
+"n": 154
+},
+{
+"area": "semil",
+"name": "Воеводское",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.96309,
+"lon": 45.25788,
+"n": 155
+},
+{
+"area": "semil",
+"name": "Воробьёвка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.05345,
+"lon": 45.2583,
+"n": 156
+},
+{
+"area": "semil",
+"name": "Грибоедово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.81216,
+"lon": 45.11913,
+"n": 157
+},
+{
+"area": "semil",
+"name": "Дарьевка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.86595,
+"lon": 45.33436,
+"n": 158
+},
+{
+"area": "semil",
+"name": "Дворянский Умыс",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.94193,
+"lon": 45.5059,
+"n": 159
+},
+{
+"area": "semil",
+"name": "Дурасово",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.01068,
+"lon": 45.22074,
+"n": 160
+},
+{
+"area": "semil",
+"name": "Еленовка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.85142,
+"lon": 45.07754,
+"n": 161
+},
+{
+"area": "semil",
+"name": "Журловка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.99021,
+"lon": 45.23256,
+"n": 162
+},
+{
+"area": "semil",
+"name": "Заречный",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.03674,
+"lon": 45.20309,
+"n": 163
+},
+{
+"area": "semil",
+"name": "Знаменская Пестровка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.88789,
+"lon": 45.14467,
+"n": 164
+},
+{
+"area": "semil",
+"name": "Зыково",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.07059,
+"lon": 45.09169,
+"n": 165
+},
+{
+"area": "semil",
+"name": "Ильмино",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.78976,
+"lon": 45.65928,
+"n": 166
+},
+{
+"area": "semil",
+"name": "Качелай",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.9451,
+"lon": 45.6468,
+"n": 167
+},
+{
+"area": "semil",
+"name": "Кисловка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.88595,
+"lon": 45.03504,
+"n": 168
+},
+{
+"area": "semil",
+"name": "Кочкурово",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.03141,
+"lon": 45.43471,
+"n": 169
+},
+{
+"area": "semil",
+"name": "Красная Зорька",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.02859,
+"lon": 45.60512,
+"n": 170
+},
+{
+"area": "semil",
+"name": "Красномайский",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.95672,
+"lon": 45.42368,
+"n": 171
+},
+{
+"area": "semil",
+"name": "Любятино",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.94714,
+"lon": 45.06531,
+"n": 172
+},
+{
+"area": "semil",
+"name": "Майдан",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.9901,
+"lon": 45.59774,
+"n": 173
+},
+{
+"area": "semil",
+"name": "Малый Умыс",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.96093,
+"lon": 45.47947,
+"n": 174
+},
+{
+"area": "semil",
+"name": "Маровка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.78162,
+"lon": 45.13194,
+"n": 175
+},
+{
+"area": "semil",
+"name": "Михайловка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.07803,
+"lon": 45.65533,
+"n": 176
+},
+{
+"area": "semil",
+"name": "Монастырское",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.08794,
+"lon": 45.12862,
+"n": 177
+},
+{
+"area": "semil",
+"name": "Мурань",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.04204,
+"lon": 45.56646,
+"n": 178
+},
+{
+"area": "semil",
+"name": "Напольная Тавла",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.09652,
+"lon": 45.44622,
+"n": 179
+},
+{
+"area": "semil",
+"name": "Напольный Вьяс",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.81478,
+"lon": 45.4538,
+"n": 180
+},
+{
+"area": "semil",
+"name": "Никифоровка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.93405,
+"lon": 45.20962,
+"n": 181
+},
+{
+"area": "semil",
+"name": "Никольская Пестровка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.90627,
+"lon": 45.18226,
+"n": 182
+},
+{
+"area": "semil",
+"name": "Новая Нечаевка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.04657,
+"lon": 45.18366,
+"n": 183
+},
+{
+"area": "semil",
+"name": "Новая Пырма",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.01167,
+"lon": 45.45827,
+"n": 184
+},
+{
+"area": "semil",
+"name": "Новая Степановка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.78163,
+"lon": 45.15115,
+"n": 185
+},
+{
+"area": "semil",
+"name": "Новосельцево",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.04011,
+"lon": 45.34058,
+"n": 186
+},
+{
+"area": "semil",
+"name": "Новотроицкий",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.93547,
+"lon": 45.54383,
+"n": 187
+},
+{
+"area": "semil",
+"name": "Новотягловка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.92541,
+"lon": 45.33935,
+"n": 188
+},
+{
+"area": "semil",
+"name": "Новые Турдаки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.90305,
+"lon": 45.35461,
+"n": 189
+},
+{
+"area": "semil",
+"name": "Плодопитомнический",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.02433,
+"lon": 45.02272,
+"n": 190
+},
+{
+"area": "semil",
+"name": "Подлесная Тавла",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.09582,
+"lon": 45.4758,
+"n": 191
+},
+{
+"area": "semil",
+"name": "Полянки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 54.07636,
+"lon": 45.0796,
+"n": 192
+},
+{
+"area": "semil",
+"name": "Приволье",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.86518,
+"lon": 45.11697,
+"n": 193
+},
+{
+"area": "semil",
+"name": "Примерный",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.95022,
+"lon": 45.36614,
+"n": 194
+},
+{
+"area": "semil",
+"name": "Рассказово",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.94819,
+"lon": 45.38368,
+"n": 195
+},
+{
+"area": "semil",
+"name": "Свободный",
+"old": "",
+"place": "locality",
+"abandoned": true,
+"lat": 53.99482,
+"lon": 45.24071,
+"n": 196
+},
+{
+"area": "semil",
+"name": "Семилей",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.94303,
+"lon": 45.33738,
+"n": 197
+},
+{
+"area": "semil",
+"name": "Симбухово",
+"old": "",
+"place": "locality",
+"abandoned": true,
+"lat": 53.93233,
+"lon": 45.47886,
+"n": 198
+},
+{
+"area": "semil",
+"name": "Соколовка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.89619,
+"lon": 45.64511,
+"n": 199
+},
+{
+"area": "semil",
+"name": "Соловцово",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.79353,
+"lon": 45.09691,
+"n": 200
+},
+{
+"area": "semil",
+"name": "София",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.85734,
+"lon": 45.41587,
+"n": 201
+},
+{
+"area": "semil",
+"name": "Старая Нечаевка",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 54.04868,
+"lon": 45.19984,
+"n": 202
+},
+{
+"area": "semil",
+"name": "Старая Пырма",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.98905,
+"lon": 45.45754,
+"n": 203
+},
+{
+"area": "semil",
+"name": "Старые Турдаки",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.9167,
+"lon": 45.47713,
+"n": 204
+},
+{
+"area": "semil",
+"name": "Татарский Умыс",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.95148,
+"lon": 45.62183,
+"n": 205
+},
+{
+"area": "semil",
+"name": "Тепловка",
+"old": "",
+"place": "village",
+"abandoned": false,
+"lat": 53.98209,
+"lon": 45.47199,
+"n": 206
+},
+{
+"area": "semil",
+"name": "Умыс",
+"old": "",
+"place": "hamlet",
+"abandoned": false,
+"lat": 53.92818,
+"lon": 45.55316,
+"n": 207
+}
+]
