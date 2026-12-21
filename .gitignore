@@ -3,3 +3,11 @@ dist/
 *.local
 .worktrees/
 .DS_Store
+
+# рабочие материалы исследования — локально, не в публичном репозитории (кроме кадров РГАДА)
+research/*
+!research/case-vinogradova/
+research/case-vinogradova/*
+!research/case-vinogradova/raw/
+research/case-vinogradova/raw/*
+!research/case-vinogradova/raw/rgada-350-2-2454-nushtaeva/
