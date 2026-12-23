@@ -4069,4 +4069,4 @@
 - Браки 1842 г. в Рождественском (с скана 99) и рождения за январь — май 1843 г. по скану.
 
 ### Кропы
-- `docs/scans/ogaoo_173-11-1612/`: `scan127_l126ob_11m_fedor_kuzmy_efimova.jpg`, `scan140_l139ob_45zh_pelageya_matveya_larina.jpg`, `scan144_l143ob_71m_mikhail_filippa_kuzmina.jpg`.
+- `docs/scans/ogaoo_173-11-1612/`: `scan127_l126ob_11m_fedor_kuzmy_efimova.jpg`, `scan140_l139ob_45zh_pelageya_matveya_larina.jpg`, `scan144_l143ob_71m_mikhail_filippa_kuzmina.jpg`, `scan145_l144ob_74m_filipp_egora_andreeva.jpg`.
