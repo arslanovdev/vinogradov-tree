@@ -12,3 +12,7 @@ research/case-vinogradova/*
 research/case-vinogradova/raw/*
 !research/case-vinogradova/raw/rgada-350-2-2454-nushtaeva/
 __pycache__/
+
+# фрагменты метрических книг от участников чата — владельцы копий просили не публиковать
+docs/scans/narb_i294-3-104/
+docs/scans/narb_i294-3-144/
